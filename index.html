@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of Nidhiba Jethwa, an aspiring software developer.">
+    <title>Nidhiba Jethwa | Portfolio</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- External CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header" id="home">
+        <div class="container header-content">
+            <a class="logo" href="#home">NJ<span>.</span></a>
+            <p class="tagline">Aspiring Software Developer | MCA Student</p>
+        </div>
+    </header>
+
+    <nav class="site-nav" aria-label="Main navigation">
+        <div class="container nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero container" aria-labelledby="hero-title">
+            <div class="hero-text">
+                <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+                <h1 id="hero-title">Hi, I'm <span>Nidhiba Jethwa.</span></h1>
+                <p class="hero-intro">A computer applications student interested in web development and creating useful digital solutions.</p>
+                <a class="button" href="#projects">Explore My Projects</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://placehold.co/320x320/e8edf8/26345c?text=Your+Photo"
+                     alt="Placeholder portrait for Nidhiba Jethwa" width="320" height="320">
+            </div>
+        </section>
+
+        <section class="section section-soft" id="about">
+            <div class="container narrow">
+                <p class="eyebrow">GET TO KNOW ME</p>
+                <h2>About Me</h2>
+                <p>I am a BCA graduate and currently pursuing a Master of Computer Applications (MCA). I am interested in web and software development, enjoy learning new technologies, and look forward to strengthening my practical skills through projects and hands-on experience.</p>
+            </div>
+        </section>
+
+        <section class="section container" id="skills">
+            <p class="eyebrow">WHAT I WORK WITH</p>
+            <h2>My Skills</h2>
+            <ul class="skills-list">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>C#</li>
+                <li>ASP.NET MVC</li>
+                <li>SQL</li>
+                <li>Python</li>
+            </ul>
+        </section>
+
+        <section class="section section-soft" id="projects">
+            <div class="container">
+                <p class="eyebrow">SELECTED WORK</p>
+                <h2>My Projects</h2>
+                <div class="project-grid">
+                    <article class="project-card">
+                        <span class="project-number">01</span>
+                        <h3>Student Management System</h3>
+                        <p>A student record management project developed using ASP.NET MVC and C#, with a user interface built using CSS and JavaScript.</p>
+                        <p class="project-tools">ASP.NET MVC · C# · CSS · JavaScript</p>
+                    </article>
+                    <article class="project-card">
+                        <span class="project-number">02</span>
+                        <h3>Loan Prediction System</h3>
+                        <p>A C# .NET project focused on using loan-related information to support the assessment of loan eligibility.</p>
+                        <p class="project-tools">C# · .NET</p>
+                    </article>
+                    <article class="project-card">
+                        <span class="project-number">03</span>
+                        <h3>Personal Portfolio Website</h3>
+                        <p>A responsive personal website presenting my background, technical skills, projects, and contact information.</p>
+                        <p class="project-tools">HTML · CSS</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section container" id="contact">
+            <div class="narrow">
+                <p class="eyebrow">LET'S CONNECT</p>
+                <h2>Contact Me</h2>
+                <p class="contact-intro">Have a question or want to get in touch? Send me a message using the form below.</p>
+                <form class="contact-form" action="#" method="post">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your name" required>
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Write your message here" required></textarea>
+
+                    <button class="button" type="submit">Send Message</button>
+                </form>
+                <p class="form-note">Note: This demonstration form does not send messages because it is not connected to a backend service.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Nidhiba Jethwa. All Rights Reserved.</p>
+            <a href="#home">Back to top ↑</a>
+        </div>
+    </footer>
+</body>
+</html>
